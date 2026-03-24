@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_dBOHISHaEfGdUa8vuDq_ww" name="USER" id="_dBOHICHaEfGdUa8vuDq_ww" dataPackage="_dBOHIiHaEfGdUa8vuDq_ww" Server="Localhost 127.0.0.1" FilePath="C:/Users/crougier/Desktop/POC NIORT/CAN_NextDecision - Donnees POC/ETL/INPUT DATA POC - ETL/Données table USER.csv" Format="WINDOWS" Encoding="ISO-8859-1" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_dBOHIiHaEfGdUa8vuDq_ww" name="default" dataManager="_dBOHISHaEfGdUa8vuDq_ww">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_dBOHIyHaEfGdUa8vuDq_ww" id="_ZbbFICHaEfGdUa8vuDq_ww" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dBOHJCHaEfGdUa8vuDq_ww" label="user_id" length="6" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dBOHJSHaEfGdUa8vuDq_ww" label="user_name" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dBOHJiHaEfGdUa8vuDq_ww" label="full_name" length="22" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dBOHJyHaEfGdUa8vuDq_ww" label="email" length="37" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dBOHKCHaEfGdUa8vuDq_ww" label="deleted" length="1" talendType="id_Character" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dBOHKSHaEfGdUa8vuDq_ww" label="deleted_date" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_dBOHKiHaEfGdUa8vuDq_ww" label="last_user_activity" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

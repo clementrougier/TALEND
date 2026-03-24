@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_CgMysCOfEfG7IubvKD6rAg" confirmationNeeded="false" hide="true" name="Default">
+    <contextParameter xmi:id="_CgOA0COfEfG7IubvKD6rAg" comment="" name="HOTE" prompt="HOTE?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_CgOA0SOfEfG7IubvKD6rAg" comment="" name="BDD" prompt="BDD?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_CgOA0iOfEfG7IubvKD6rAg" comment="" name="USER" prompt="USER?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_c4q7QCOfEfG7IubvKD6rAg" comment="" name="PORT" prompt="PORT?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_c4q7QSOfEfG7IubvKD6rAg" comment="" name="SCHEMA" prompt="SCHEMA?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_c4q7QiOfEfG7IubvKD6rAg" comment="" name="MDP" prompt="MDP?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_CgOA0yOfEfG7IubvKD6rAg" confirmationNeeded="false" hide="false" name="DEV">
+    <contextParameter xmi:id="_CgOA1COfEfG7IubvKD6rAg" comment="" name="HOTE" prompt="HOTE?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="192.168.6.91"/>
+    <contextParameter xmi:id="_CgOn4COfEfG7IubvKD6rAg" comment="" name="BDD" prompt="BDD?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="POS"/>
+    <contextParameter xmi:id="_CgOn4SOfEfG7IubvKD6rAg" comment="" name="USER" prompt="USER?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="pos_user"/>
+    <contextParameter xmi:id="_c4q7QyOfEfG7IubvKD6rAg" comment="" name="PORT" prompt="PORT?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="5432"/>
+    <contextParameter xmi:id="_c4q7RCOfEfG7IubvKD6rAg" comment="" name="SCHEMA" prompt="SCHEMA?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="POC-AGNiort"/>
+    <contextParameter xmi:id="_c4q7RSOfEfG7IubvKD6rAg" comment="" name="MDP" prompt="MDP?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:WHGfdRc9NPDpRGq8t/hkKB4jwh5UHvgxEstBonYmUuoe3xlJUQUDfuk="/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_CgOn4iOfEfG7IubvKD6rAg" confirmationNeeded="false" hide="false" name="PROD">
+    <contextParameter xmi:id="_CgREICOfEfG7IubvKD6rAg" comment="" name="HOTE" prompt="HOTE?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_CgREISOfEfG7IubvKD6rAg" comment="" name="BDD" prompt="BDD?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_CgREIiOfEfG7IubvKD6rAg" comment="" name="USER" prompt="USER?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_c4q7RiOfEfG7IubvKD6rAg" comment="" name="PORT" prompt="PORT?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_c4q7RyOfEfG7IubvKD6rAg" comment="" name="SCHEMA" prompt="SCHEMA?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_c4q7SCOfEfG7IubvKD6rAg" comment="" name="MDP" prompt="MDP?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+  </talendfile:ContextType>
+</xmi:XMI>
